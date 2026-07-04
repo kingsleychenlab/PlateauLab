@@ -1,0 +1,17 @@
+# Core solver (required)
+numpy>=1.24
+scipy>=1.10
+
+# Visualisation for the Python examples (optional but recommended)
+matplotlib>=3.7
+
+# Optional mesh interoperability (the built-in OBJ writer needs neither)
+trimesh>=4.0
+meshio>=5.3
+
+# Optional backend for the web frontend
+fastapi>=0.110
+uvicorn>=0.27
+
+# Testing
+pytest>=7.0
